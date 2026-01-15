@@ -9,9 +9,9 @@ set autoindent              	" indent a new line the same amount as the line jus
 filetype plugin indent on   	" allow auto-indenting depending on file type
 filetype plugin on          	" enables plugins based on the detected file type.
 syntax on                   	" syntax highlighting
-"set cursorline              	 " highlight current cursorline
-set cursorcolumn            	" highlight the cursor column
 set showmatch               	" highlights the matching bracket, parenthesis, or brace when you type one.
+"set cursorline              	 " highlight current cursorline
+"set cursorcolumn            	" highlight the cursor column
 
 "generic
 set nocompatible            	" disables Vi compatibility mode, allowing you to use Vim's more advanced features.
